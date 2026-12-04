@@ -126,7 +126,7 @@ namespace PizzeriaLaToscana
             // Validar datos del cliente y tipo de entrega
             if (txtNombre.Text == "" || txtTelefono.Text == "" || (rdbLlevar.Checked == false && rdbDomicilio.Checked == false && rdbLocal.Checked == false))
             {
-                MessageBox.Show("Debe ingresar su nombre y teléfono y tipo de entrega");
+                MessageBox.Show("Faltan datos: revisa el nombre, el teléfono y el tipo de entrega");
                 return;
             }
 
