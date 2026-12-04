@@ -40,5 +40,6 @@ El subtotal, el descuento, el recargo y el total a pagar, todo con dos decimales
 <img width="801" height="768" alt="calculo" src="https://github.com/user-attachments/assets/372b170c-7ec2-442e-825b-e30205de4ae3" />
 
 ### 3. Con un mensaje de validación
+<img width="824" height="760" alt="{092D9E1E-635A-4836-8AD6-1D0DAC84505F}" src="https://github.com/user-attachments/assets/65a12540-328d-4cb0-9d7c-36e0b3187ebe" />
 
-<img width="805" height="774" alt="validacion" src="https://github.com/user-attachments/assets/ccc9c77a-8832-4867-8d34-7fefe3803208" />
+
